@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -38,6 +37,7 @@ h1 {
     padding: 12px;
     text-align: center;
 }
+
 /* navbar */
 
 
@@ -58,4 +58,30 @@ h1 {
 
 .navbar li {
     cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 12px;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
 }
